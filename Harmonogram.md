@@ -1,12 +1,13 @@
 # 21-28.XI
-Programistyczne początki:
-1. Wklejenie pyVCF do biopythona (dwie/trzy osoby):
+## Programistyczne początki:  
+### Wklejenie pyVCF do biopythona (dwie/trzy osoby):  
 * pliki i foldery z funkcjami, __init__.py do bioVCF/Bio/VCF
 * skrypty (jeśli są) do bioVCF/Scripts/VCF
 * dane do testów istniejące i zebrane nowe do bioVCF/Tests/VCF
 * plik testujący test_VCF.py do bioVCF/Tests
 * poprawki strukturalne
-2. Zmiana istniejącego fetcha (dwie osoby):
+
+### Zmiana istniejącego fetcha (dwie osoby):  
 * stestowanie czy intersect z pyBedTools działa z plikami .tbi
 * jeśli tak - wywalenie pysamowego fetcha, jeśli nie - wymyślenie innego rozwiązania bądź zrobienie fetcha zależnego od pliku
 * (sprawdzenie czy pyVCF jest gdzie indziej zależny od pysama - jak nie, to pozbycie się go)
@@ -15,7 +16,7 @@ Programistyczne początki:
 * tłumaczenie GFF na BED
 * rozwinięcie fetcha na działanie na: podany region (+ plik .tbi (?)), listę regionów (?), filtrowanie przez BED i GFF
 
---> tu możliwa obsuwa o tydzień, bo dużo niewiadomych - coś może się nagle okazać <--
+__--> tu możliwa obsuwa o tydzień, bo dużo niewiadomych - coś może się nagle okazać <--__
 
 # 28.XI-5.XII
 podstawienie nowego fetcha do wciągniętego pyVCF, z zależnościami odpowiednimi, stestowanie na znalezionych plikach już.
