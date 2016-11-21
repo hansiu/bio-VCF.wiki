@@ -1,13 +1,15 @@
 # 21-28.XI
 ## Programistyczne początki:  
-### Wklejenie pyVCF do biopythona (dwie/trzy osoby):  
-* pliki i foldery z funkcjami, __init__.py do bioVCF/Bio/VCF
-* skrypty (jeśli są) do bioVCF/Scripts/VCF
-* dane do testów istniejące i zebrane nowe do bioVCF/Tests/VCF
-* plik testujący test_VCF.py do bioVCF/Tests
-* poprawki strukturalne
+### Wklejenie pyVCF do biopythona (Zosia, Zofia, Hania):  
+* pliki i foldery z funkcjami, __init__.py w bioVCF/Bio/VCF
+* skrypty w bioVCF/Scripts/VCF
+* Zosia: dane do testów w bioVCF/Tests/VCF i plik testujący test_VCF.py w bioVCF/Tests
+* poprawki strukturalne - zrobienie tego wg schematu biopythonowego (na np. przykładzie Entrez)
+* stestowanie czy działa z biopythonem (python3 setup.py build, install, test; następnie from Bio import VCF i próby)
+* ogarnięcie co to wszystko robi
+* jak starczy czasu dokumentacja
 
-### Zmiana istniejącego fetcha (dwie osoby):  
+### Zmiana istniejącego fetcha (Agnieszka i Karolina):  
 * stestowanie czy intersect z pyBedTools działa z plikami .tbi
 * jeśli nie - tworzenie BED z jednym regionem podanym i intersect w ten sposób
 * (sprawdzenie czy pyVCF jest gdzie indziej zależny od pysama - jak nie, to pozbycie się go)
@@ -16,7 +18,7 @@
 * tłumaczenie GFF na BED
 * przy podawaniu fetchowi GFF opcja np. feature='exon' czy ich lista -> wtedy najpierw filtrowanie GFF, a potem tłumaczenie na BED
 * rozwinięcie fetcha na działanie na: podany region (+ plik .tbi /BED z jednym regionem), listę regionów ([region1,region2,region3]), filtrowanie przez BED i GFF
---> Agnieszka i Karolina: 
+
 Podział fetcha na podfunkcje:
 
 *fetch na bed + vcf - Karolina
