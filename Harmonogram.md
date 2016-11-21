@@ -9,12 +9,13 @@
 
 ### Zmiana istniejącego fetcha (dwie osoby):  
 * stestowanie czy intersect z pyBedTools działa z plikami .tbi
-* jeśli tak - wywalenie pysamowego fetcha, jeśli nie - wymyślenie innego rozwiązania bądź zrobienie fetcha zależnego od pliku
+* jeśli nie - tworzenie BED z jednym regionem podanym i intersect w ten sposób
 * (sprawdzenie czy pyVCF jest gdzie indziej zależny od pysama - jak nie, to pozbycie się go)
-* dodanie zależności od pyBedTools
+* dodanie zależności od pyBedTools (import)
 * napisanie wieloregionowego fetcha przy pomocy pyBedTools
 * tłumaczenie GFF na BED
-* rozwinięcie fetcha na działanie na: podany region (+ plik .tbi (?)), listę regionów (?), filtrowanie przez BED i GFF
+* przy podawaniu fetchowi GFF opcja np. feature='exon' czy ich lista -> wtedy najpierw filtrowanie GFF, a potem tłumaczenie na BED
+* rozwinięcie fetcha na działanie na: podany region (+ plik .tbi /BED z jednym regionem), listę regionów ([region1,region2,region3]), filtrowanie przez BED i GFF
 
 __--> tu możliwa obsuwa o tydzień, bo dużo niewiadomych - coś może się nagle okazać <--__
 
