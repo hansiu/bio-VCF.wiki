@@ -18,6 +18,7 @@
 * rozwinięcie fetcha na działanie na: podany region (+ plik .tbi /BED z jednym regionem), listę regionów ([region1,region2,region3]), filtrowanie przez BED i GFF
 --> Agnieszka i Karolina: 
 Podział fetcha na podfunkcje:
+
 *fetch na bed + vcf - Karolina
 
 *fetch na gff + vcf - Agnieszka
