@@ -19,7 +19,9 @@
 --> Agnieszka i Karolina: 
 Podział fetcha na podfunkcje:
 *fetch na bed + vcf - Karolina
+
 *fetch na gff + vcf - Agnieszka
+
 - do sprawdzenia: działanie pybedtools z .tbi; strumieniowanie i obługa baz danych wraz
 
 __--> tu możliwa obsuwa o tydzień, bo dużo niewiadomych - coś może się nagle okazać <--__
