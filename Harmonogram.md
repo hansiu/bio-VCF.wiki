@@ -2,8 +2,9 @@
 ## Programistyczne początki:  
 ### Wklejenie pyVCF do biopythona (Zosia, Zofia, Hania):  
 * pliki i foldery z funkcjami, __init__.py w bioVCF/Bio/VCF
-* skrypty w bioVCF/Scripts/VCF
-* Zosia: dane do testów w bioVCF/Tests/VCF i plik testujący test_VCF.py w bioVCF/Tests
+* Zofia: skrypty w bioVCF/Scripts/VCF
+* Zosia: dane do testów w bioVCF/Tests/VCF i plik testujący test_VCF.py w bioVCF/Tests  
+to trzeba z nimi zrobić:  
 * poprawki strukturalne - zrobienie tego wg schematu biopythonowego (na np. przykładzie Entrez)
 * stestowanie czy działa z biopythonem (python3 setup.py build, install, test; następnie from Bio import VCF i próby)
 * ogarnięcie co to wszystko robi
