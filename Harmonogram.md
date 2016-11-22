@@ -1,7 +1,7 @@
 # 21-28.XI
 ## Programistyczne początki:  
 ### Wklejenie pyVCF do biopythona (Zosia, Zofia, Hania):  
-* pliki i foldery z funkcjami, __init__.py w bioVCF/Bio/VCF
+* Hania: pliki i foldery z funkcjami, __init__.py w bioVCF/Bio/VCF
 * Zofia: skrypty w bioVCF/Scripts/VCF
 * Zosia: dane do testów w bioVCF/Tests/VCF i plik testujący test_VCF.py w bioVCF/Tests  
 
