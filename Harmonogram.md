@@ -32,10 +32,18 @@ Podział fetcha na podfunkcje:
 __--> tu możliwa obsuwa o tydzień, bo dużo niewiadomych - coś może się nagle okazać <--__
 
 # 28.XI-5.XII
-podstawienie nowego fetcha do wciągniętego pyVCF, z zależnościami odpowiednimi, stestowanie na znalezionych plikach już.
-poprawki
-streamy
-fetch na streamach - test działania i możliwości
+podstawienie nowego fetcha do wciągniętego pyVCF, z zależnościami odpowiednimi
+
+TESTY c.d: (Zosia)
+kontynuacja zeszłego tygodnia
+
+SKRYPTY c.d: (Zofia)
+kontynuacja zeszłego tygodnia
+
+FETCH c.d: (Agnieszka)
+testy nowego fetcha
+fetch na streamach zrobienie, test działania i możliwości
+
 
 # 5-12.XII
 wsparcie dla baz - początek
