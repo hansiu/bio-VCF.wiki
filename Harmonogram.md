@@ -23,9 +23,9 @@ to trzeba z nimi zrobić:
 
 Podział fetcha na podfunkcje:
 
-*fetch na bed + vcf - Karolina
+* fetch na bed + vcf - Karolina
 
-*fetch na gff + vcf - Agnieszka
+* fetch na gff + vcf - Agnieszka
 
 - do sprawdzenia: działanie pybedtools z .tbi; strumieniowanie i obługa baz danych wraz
 
