@@ -1,9 +1,9 @@
 # 21-28.XI
 ## Programistyczne początki:  
 ### Wklejenie pyVCF do biopythona (Zosia, Zofia, Hania):  
-* Hania: pliki i foldery z funkcjami, __init__.py w bioVCF/Bio/VCF
-* Zofia: skrypty w bioVCF/Scripts/VCF
-* Zosia: dane do testów w bioVCF/Tests/VCF i plik testujący test_VCF.py w bioVCF/Tests  
+* Hania: pliki i foldery z funkcjami, __init__.py w bioVCF/Bio/VCF +
+* Zofia: skrypty w bioVCF/Scripts/VCF +/-
+* Zosia: dane do testów w bioVCF/Tests/VCF i plik testujący test_VCF.py w bioVCF/Tests  +/-
 
 to trzeba z nimi zrobić:  
 * poprawki strukturalne - zrobienie tego wg schematu biopythonowego (na np. przykładzie Entrez)
@@ -11,7 +11,7 @@ to trzeba z nimi zrobić:
 * ogarnięcie co to wszystko robi
 * jak starczy czasu dokumentacja
 
-### Zmiana istniejącego fetcha (Agnieszka i Karolina):  
+### Zmiana istniejącego fetcha (Agnieszka i Karolina): +  
 * stestowanie czy intersect z pyBedTools działa z plikami .tbi
 * jeśli nie - tworzenie BED z jednym regionem podanym i intersect w ten sposób
 * (sprawdzenie czy pyVCF jest gdzie indziej zależny od pysama - jak nie, to pozbycie się go)
@@ -23,26 +23,32 @@ to trzeba z nimi zrobić:
 
 Podział fetcha na podfunkcje:
 
-* fetch na bed + vcf - Karolina
+* fetch na bed + vcf - Karolina +
 
-* fetch na gff + vcf - Agnieszka
+* fetch na gff + vcf - Agnieszka +
 
 - do sprawdzenia: działanie pybedtools z .tbi; strumieniowanie i obługa baz danych wraz
 
-__--> tu możliwa obsuwa o tydzień, bo dużo niewiadomych - coś może się nagle okazać <--__
+__--> tu możliwa obsuwa o tydzień, bo dużo niewiadomych - coś może się nagle okazać <--__  
 
 # 28.XI-5.XII
-podstawienie nowego fetcha do wciągniętego pyVCF, z zależnościami odpowiednimi
+podstawienie nowego fetcha do wciągniętego pyVCF, z zależnościami odpowiednimi - zrobione
 
 TESTY c.d: (Zosia)
-kontynuacja zeszłego tygodnia
+* kontynuacja zeszłego tygodnia
 
 SKRYPTY c.d: (Zofia)
-kontynuacja zeszłego tygodnia
+* kontynuacja zeszłego tygodnia
 
 FETCH c.d: (Agnieszka)
-testy nowego fetcha
-fetch na streamach zrobienie, test działania i możliwości
+* testy nowego fetcha
+* fetch na streamach zrobienie, test działania i możliwości
+
+HAP  (? Karolina, Hania?):
+* przykładowe pliki
+* badanie struktury
+* parser prosty
+* zwracanie podstawowych informacji z pliku
 
 
 # 5-12.XII
