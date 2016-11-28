@@ -10,3 +10,9 @@ SKRYPTY c.d: (Zofia)
 FETCH c.d: (Agnieszka)
 * testy nowego fetcha
 * fetch na streamach zrobienie, test działania i możliwości
+
+HAP  (? Karolina, Hania?):
+* przykładowe pliki
+* badanie struktury
+* parser prosty
+* zwracanie podstawowych informacji z pliku
