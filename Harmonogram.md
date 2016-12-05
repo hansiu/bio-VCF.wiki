@@ -52,16 +52,20 @@ HAP  (? Karolina, Hania?):
 
 
 # 5-12.XII
+rozwijanie parsera do haplotypów (więcej opcji (__eq__ itp), writer)
+funkcje do haplotypów
 wsparcie dla baz - początek
-haplotypy początek
+skrypty cd.
+fetch testy
 (+ obsługa metadanych w wolnej chwili)
 
 # 12-19.XII
 wsparcie dla baz kontynuacja
-haplotypy kontynuacja
+haplotypy początek
 (+ obsługa metadanych w wolnej chwili)
 
 # 19-26.XII
+haplotypy kontynuacja
 (+ obsługa metadanych w wolnej chwili)
 
 # 26.XII-2.I
